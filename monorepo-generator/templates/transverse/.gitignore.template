@@ -1,0 +1,54 @@
+# Environnement & Secrets (NE JAMAIS COMMITER)
+.env
+.env.local
+.env.*.local
+
+# OS & Éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Node.js / Next.js / Frontend
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Java / Maven / Gradle
+target/
+.gradle/
+build/
+*.jar
+*.war
+*.class
+
+# Go
+bin/
+coverage.out
+
+# SonarQube & Logs
+.scannerwork/
+*.log

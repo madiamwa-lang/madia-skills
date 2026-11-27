@@ -1,0 +1,66 @@
+# Configuration pre-commit pour le monorepo
+# Installer : pip install pre-commit && pre-commit install --install-hooks -t pre-commit -t commit-msg -t pre-push
+default_install_hook_types: [pre-commit, commit-msg, pre-push]
+default_stages: [pre-commit]
+
+repos:
+  # 1. Contrôles généraux et hygiène de fichiers
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+        args: [--allow-multiple-documents]
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: ['--maxkb=1000']
+      - id: detect-private-key
+
+  # 2. Détection de secrets
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.4
+    hooks:
+      - id: gitleaks
+        args: [--config=templates/transverse/gitleaks.toml, --verbose]
+
+  # 3. Linter Dockerfile
+  - repo: https://github.com/hadolint/hadolint
+    rev: v2.12.0
+    hooks:
+      - id: hadolint-docker
+        files: Dockerfile.*$
+
+  # 4. Validation des messages de commit (Conventional Commits)
+  - repo: https://github.com/alessandrojcm/commitlint-pre-commit-hook
+    rev: v9.16.0
+    hooks:
+      - id: commitlint
+        stages: [commit-msg]
+        additional_dependencies: ['@commitlint/config-conventional']
+
+  # 5. Hooks locaux pour Python (Ruff, Mypy)
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check (Python)
+        entry: ruff check --fix
+        language: system
+        types: [python]
+        files: ^(crm|chatbot|backend)/(.*)\.py$
+
+      - id: ruff-format
+        name: ruff format (Python)
+        entry: ruff format
+        language: system
+        types: [python]
+        files: ^(crm|chatbot|backend)/(.*)\.py$
+
+      # Hook pre-push : Tests et Couverture
+      - id: pre-push-tests
+        name: tests & couverture (pre-push)
+        entry: make coverage
+        language: system
+        stages: [pre-push]
+        pass_filenames: false

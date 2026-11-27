@@ -1,0 +1,43 @@
+.PHONY: help setup lint format test coverage security sonar quality clean
+
+help: ## Affiche l'aide des commandes du monorepo {{PROJECT_NAME}}
+	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-15s\033[0m %s\n", $$1, $$2}'
+
+setup: ## Installe les dépendances locales et les hooks Git (pre-commit / commit-msg / pre-push)
+	@echo "-> Installation des hooks pre-commit..."
+	@command -v pre-commit >/dev/null 2>&1 && pre-commit install --hook-type pre-commit --hook-type commit-msg --hook-type pre-push || echo "Installez pre-commit : pip install pre-commit"
+	@# TODO: Ajouter ici les commandes setup par service généré
+
+lint: ## Exécute l'analyse statique sans modification sur tous les services
+	@echo "-> Linting global..."
+	@# TODO: Appeler les linters de chaque service
+
+format: ## Formate automatiquement le code sur tous les services
+	@echo "-> Formatage global..."
+	@# TODO: Appeler les formateurs de chaque service
+
+test: ## Exécute les tests unitaires, d'intégration et d'architecture
+	@echo "-> Exécution des tests..."
+	@# TODO: Appeler les runners de tests de chaque service
+
+coverage: ## Vérifie le seuil minimal de couverture (>= 75%)
+	@echo "-> Vérification de la couverture (>= 75%)..."
+	@# TODO: Exécuter les rapports de couverture avec --fail-under=75 / JaCoCo / Vitest
+
+security: ## Lance les scans SAST, audit de dépendances et détection de secrets
+	@echo "-> Audit sécurité & secrets..."
+	@command -v gitleaks >/dev/null 2>&1 && gitleaks detect --no-git --config=gitleaks.toml || echo "gitleaks non installé"
+	@# TODO: Ajouter pip-audit / npm audit / dependency-check
+
+sonar-up: ## Démarre SonarQube local (Docker)
+	docker compose -f docker-compose.sonarqube.yml up -d
+
+sonar-down: ## Arrête SonarQube local
+	docker compose -f docker-compose.sonarqube.yml down
+
+sonar: ## Lance l'analyse SonarQube sur les services configurés
+	@echo "-> Analyse SonarQube..."
+	@# TODO: Appeler sonar-scanner / mvn sonar:sonar par service
+
+quality: lint test coverage security ## Pipeline qualité complet avant merge/push
+	@echo "✅ Tous les contrôles qualité sont passés."

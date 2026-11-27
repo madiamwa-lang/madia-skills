@@ -1,0 +1,44 @@
+# {{PROJECT_NAME}}
+
+Monorepo multi-services structuré selon les principes de la **Clean Architecture (Hexagonale)** et outillé pour une **Assurance Qualité locale rigoureuse**.
+
+## Architecture du Monorepo
+
+```text
+{{PROJECT_SLUG}}/
+├── backend/                 # Services backend (Clean Architecture)
+├── frontend/                # Applications frontend (Clean Architecture)
+├── observability/           # Monitoring & télémétrie (optionnel)
+├── docs/
+│   ├── architecture/        # Documentation d'architecture
+│   └── installation/        # Guides d'installation dev & agents IA
+├── docker-compose.yml       # Orchestration locale des services
+├── docker-compose.sonarqube.yml
+├── Makefile                 # Commandes unifiées (setup, lint, test, coverage, quality)
+└── AGENTS.md                # Règles pour les agents IA de développement
+```
+
+## Démarrage Rapide
+
+1. Copier le modèle d'environnement :
+   ```bash
+   cp .env.example .env
+   ```
+2. Installer les outils et hooks Git :
+   ```bash
+   make setup
+   ```
+3. Lancer les contrôles qualité complets :
+   ```bash
+   make quality
+   ```
+
+## Seuils d'Assurance Qualité
+- **Couverture de tests** : ≥ 75 %
+- **Vulnérabilités (High/Critical)** : 0
+- **Complexité cyclomatique** : ≤ 10 par fonction
+- **Duplication de code** : ≤ 3 %
+- **Quality Gate SonarQube** : Note A
+
+## 🤖 Instructions pour les Agents IA
+Tout agent IA intervenant sur ce dépôt doit lire [`AGENTS.md`](AGENTS.md) et [`docs/installation/AGENTS-installation.md`](docs/installation/AGENTS-installation.md) avant toute action.

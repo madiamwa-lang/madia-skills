@@ -1,0 +1,20 @@
+title = "Règles Gitleaks Monorepo"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Fichiers et chemins autorisés"
+paths = [
+  '''^\.env\.example$''',
+  '''^.*test.*$''',
+  '''^.*fixture.*$''',
+  '''^.*mock.*$'''
+]
+
+[[rules]]
+id = "generic-api-key"
+description = "Clé API générique détectée"
+regex = '''(?i)(api[_-]?key|secret[_-]?key|auth[_-]?token)\s*[:=]\s*['"][0-9a-zA-Z\-_]{16,}['"]'''
+secretGroup = 1
+keywords = ["api_key", "secret_key", "auth_token", "apikey", "secret"]

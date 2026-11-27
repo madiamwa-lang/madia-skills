@@ -1,0 +1,19 @@
+# Instructions Agents IA — {{PROJECT_NAME}}
+
+Ce dépôt est un monorepo structuré selon la **Clean Architecture (Hexagonale)** et soumis à un contrôle qualité strict.
+
+## Règles d'Architecture (Non négociables)
+1. **Inversion de dépendances** : `domain/` ne dépend d'aucun framework, ORM, base de données ou contrôleur HTTP.
+2. **Séparation stricte** : `interfaces/` -> `application/` -> `domain/` <- `infrastructure/`.
+3. **Tests de frontières** : Ne jamais contourner ou désactiver ArchUnit (Java), `import-linter` (Python) ou les règles ESLint de frontières (TypeScript).
+
+## Environnement de Développement & Contrôle Qualité
+Pour toute demande relative à la mise en place de l'environnement local, aux linters, tests, hooks Git ou SonarQube, suivez impérativement les instructions de [`docs/installation/AGENTS-installation.md`](docs/installation/AGENTS-installation.md).
+
+## Seuils Qualité
+- Couverture de tests ≥ 75 %
+- 0 vulnérabilité High / Critical
+- Complexité cyclomatique ≤ 10
+- Duplication ≤ 3 %
+- Commits au format Conventional Commits (`feat:`, `fix:`, `chore:`, etc.)
+- Aucun secret dans le code ou Git (tout passe par `.env`, modèle dans `.env.example`).
