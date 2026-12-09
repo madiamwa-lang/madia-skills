@@ -1,0 +1,60 @@
+{
+  "_commentaire": "Gabarit à remplir — un ordre de mission par entrée de « personnes ». Les champs facultatifs peuvent être omis ; les champs requis manquants sont marqués [À COMPLÉTER : ...] dans le document livré (statut PROJET).",
+
+  "reference_projet": "PSO-XXXX/MIN…/SADM/PG",
+  "suffixe_numero": "OS-OM",
+  "mois_annee": "12/2026",
+  "intitule_marche": "Marché N°____/____ du ____ portant sur …",
+  "lettre_reference": "Lettre N°____ du ____ portant …",
+  "lieu_signature": "Yaoundé",
+  "date_signature": "JJ/MM/AAAA",
+  "signataire": "MADIBA Guillaume Olivier",
+  "signataire_qualite": "Gérant",
+  "mention_confidentiel": false,
+  "numero_depart": 1,
+  "modele_fiche_decharge_valide": false,
+  "coordonnees_pied": null,
+
+  "equipes": [
+    {
+      "id": "E1",
+      "libelle_bandeau": "ÉQUIPE 1 — AXE … (VÉHICULE UNIQUE PICKUP 4X4)",
+      "destinations": "Yaoundé – Bertoua – Ngaoundéré",
+      "date_debut": "JJ/MM/AAAA",
+      "date_fin": "JJ/MM/AAAA",
+      "nb_jours_calendaires": null,
+      "remarques_periode": null,
+      "structures_a_viser": [
+        { "structure": "…", "date_arrivee": "JJ/MM/AAAA", "date_depart": "JJ/MM/AAAA" }
+      ],
+      "moyens_transport": ["vehicule_entreprise"]
+    }
+  ],
+
+  "personnes": [
+    {
+      "id": "E1-01",
+      "equipe_id": "E1",
+      "civilite": "Monsieur | Madame | (vide si inconnue)",
+      "nom_complet": "NOM Prénom",
+      "titre": "Dr | M. | Mme | (optionnel)",
+      "fonction_qualite": "Fonction (statut, ex. : Consultant MADIA SARL | MADIA SARL | Représentant MOA)",
+      "objet_mission": "Texte complet de l'objet de la mission.",
+      "libelle_signataire_gauche": "Le Chef de Projet | Le Consultant | L'Expert MINFOF | Le Chauffeur | L'Intéressé(e)",
+      "moyens_transport": null,
+      "avantages": {
+        "logement":            { "actif": null, "nuitees": null, "plafond": null, "detail": "" },
+        "transport":           { "actif": null, "montant": null, "detail": "" },
+        "transport_urbain":    { "actif": null, "montant": null, "detail": "" },
+        "indemnite_mission":   { "actif": null, "taux_journalier": null, "nb_jours": null,
+                                 "type": "Forfait tout compris | Perdiem mission",
+                                 "detail": "" },
+        "credit_communication":{ "actif": null, "mode": "forfait | par_jour", "montant": null, "nb_jours": null },
+        "connexion_internet":  { "actif": null, "detail": "" },
+        "autre":               { "actif": false, "lignes": [
+                                   { "libelle": "Carburant | Péages | Imprévus…", "montant": null }
+                                 ] }
+      }
+    }
+  ]
+}

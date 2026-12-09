@@ -1,0 +1,221 @@
+{
+  "_commentaire": "Jeu de données D'EXEMPLE reconstitué d'après la structure du fichier « Ordres_de_Service_Personnel_Mission_SIGIF3_Dec2026.docx » (9 ordres, 2 équipes) décrite dans le prompt du skill. Les noms autres que le gérant (donné par le prompt), les montants et les intitulés sont FICTIFS et servent au test de régénération : ils ne sont pas destinés à être livrés telle quelle.",
+
+  "reference_projet": "PSO-SIGIF3/MINFOF/SADM/PG",
+  "suffixe_numero": "OS-OM",
+  "mois_annee": "12/2026",
+  "intitule_marche": "Marché N°0039/2026 du 12/08/2026 pour l'accompagnement du Système Intégré de Gestion Intégrée des Finances Publiques (SIGIF 3)",
+  "lettre_reference": "Lettre de MINFOF N°6365/MINFOF/DED du 30/11/2026 portant notification de la mission de vérification des postes comptables",
+  "lieu_signature": "Yaoundé",
+  "date_signature": "02/12/2026",
+  "signataire": "MADIBA Guillaume Olivier",
+  "signataire_qualite": "Gérant",
+  "mention_confidentiel": false,
+  "numero_depart": 1,
+  "modele_fiche_decharge_valide": false,
+
+  "equipes": [
+    {
+      "id": "E1",
+      "libelle_bandeau": "ÉQUIPE 1 — AXE CENTRE – EST – ADAMAOUA (VÉHICULE UNIQUE PICKUP 4X4)",
+      "destinations": "Yaoundé – Bertoua – Ngaoundéré",
+      "date_debut": "07/12/2026",
+      "date_fin": "13/12/2026",
+      "nb_jours_calendaires": 7,
+      "remarques_periode": "La journée de dimanche 13/12 est réservée au transit de retour.",
+      "structures_a_viser": [
+        { "structure": "Délégation régionale de l'Est à Bertoua", "date_arrivee": "08/12/2026", "date_depart": "10/12/2026" },
+        { "structure": "Délégation régionale de l'Adamaoua à Ngaoundéré", "date_arrivee": "11/12/2026", "date_depart": "12/12/2026" }
+      ],
+      "moyens_transport": ["vehicule_entreprise"]
+    },
+    {
+      "id": "E2",
+      "libelle_bandeau": "ÉQUIPE 2 — AXE LITTORAL – OUEST – NORD-OUEST (VÉHICULE UNIQUE PICKUP 4X4)",
+      "destinations": "Douala – Bafoussam – Bamenda",
+      "date_debut": "07/12/2026",
+      "date_fin": "13/12/2026",
+      "nb_jours_calendaires": 7,
+      "remarques_periode": "La journée de dimanche 13/12 est réservée au transit de retour.",
+      "structures_a_viser": [
+        { "structure": "Délégation régionale du Littoral à Douala", "date_arrivee": "08/12/2026", "date_depart": "10/12/2026" },
+        { "structure": "Délégation régionale du Nord-Ouest à Bamenda", "date_arrivee": "11/12/2026", "date_depart": "12/12/2026" }
+      ],
+      "moyens_transport": ["vehicule_entreprise"]
+    }
+  ],
+
+  "personnes": [
+    {
+      "id": "E1-01",
+      "equipe_id": "E1",
+      "civilite": "Monsieur",
+      "nom_complet": "NGONO ATANGA Jean Pierre",
+      "titre": "M.",
+      "fonction_qualite": "Chef de Projet (Consultant MADIA SARL)",
+      "objet_mission": "Coordonner et conduire la mission de vérification des postes comptables sur les axes Centre, Est et Adamaoua dans le cadre de la mise en œuvre du projet SIGIF 3.",
+      "libelle_signataire_gauche": "Le Chef de Projet",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 20000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 20 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": false, "detail": "" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 40000, "nb_jours": 6, "type": "Perdiem mission", "detail": "" },
+        "credit_communication": { "actif": true, "mode": "par_jour", "montant": 15000, "nb_jours": 6 },
+        "connexion_internet": { "actif": true, "detail": "Abonnement internet mobile fourni par l'entreprise" },
+        "autre": { "actif": true, "lignes": [ { "libelle": "Carburant et péages", "montant": 50000 } ] }
+      }
+    },
+    {
+      "id": "E1-02",
+      "equipe_id": "E1",
+      "civilite": "Madame",
+      "nom_complet": "OBIANG BELLA Sylvie Coralie",
+      "titre": "Mme",
+      "fonction_qualite": "Expert Finances Publiques (Représentant MOA)",
+      "objet_mission": "Vérifier les postes comptables des structures visitées sur les axes Centre, Est et Adamaoua dans le cadre de la mise en œuvre du projet SIGIF 3.",
+      "libelle_signataire_gauche": "L'Expert MINFOF",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 20000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 20 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": false, "detail": "" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 40000, "nb_jours": 6, "type": "Perdiem mission", "detail": "" },
+        "credit_communication": { "actif": true, "mode": "par_jour", "montant": 10000, "nb_jours": 6 },
+        "connexion_internet": { "actif": true, "detail": "Abonnement internet mobile fourni par l'entreprise" },
+        "autre": { "actif": false, "lignes": [] }
+      }
+    },
+    {
+      "id": "E1-03",
+      "equipe_id": "E1",
+      "civilite": "Madame",
+      "nom_complet": "TCHOUMBA EPEE Nathalie",
+      "titre": "Mme",
+      "fonction_qualite": "Analyste Financier (MADIA SARL)",
+      "objet_mission": "Contrôler les états de rapprochement bancaire et les journaux comptables des structures visitées sur les axes Centre, Est et Adamaoua.",
+      "libelle_signataire_gauche": "Le Consultant",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 10000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 10 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": true, "montant": 5000, "detail": "Forfait transport urbain" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 15000, "nb_jours": 6, "type": "Perdiem mission", "detail": "Taux analyste — écart vis-à-vis du Chef de Projet, à valider" },
+        "credit_communication": { "actif": true, "mode": "par_jour", "montant": 5000, "nb_jours": 6 },
+        "connexion_internet": { "actif": false, "detail": "" },
+        "autre": { "actif": false, "lignes": [] }
+      }
+    },
+    {
+      "id": "E1-04",
+      "equipe_id": "E1",
+      "civilite": "Madame",
+      "nom_complet": "KAMGANG NGO BASSONG Estelle",
+      "titre": "Mme",
+      "fonction_qualite": "Assistant Comptable (MADIA SARL)",
+      "objet_mission": "Assister l'équipe dans la saisie et la compilation des pièces justificatives collectées lors de la mission de vérification des postes comptables.",
+      "libelle_signataire_gauche": "Le Consultant",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 10000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 10 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": true, "montant": 5000, "detail": "Forfait transport urbain" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 15000, "nb_jours": 6, "type": "Perdiem mission", "detail": "Taux assistant — écart vis-à-vis du Chef de Projet, à valider" },
+        "credit_communication": { "actif": false, "montant": null, "nb_jours": null },
+        "connexion_internet": { "actif": false, "detail": "" },
+        "autre": { "actif": false, "lignes": [] }
+      }
+    },
+    {
+      "id": "E1-05",
+      "equipe_id": "E1",
+      "civilite": "Monsieur",
+      "nom_complet": "MBA EYENGA Christian",
+      "titre": "M.",
+      "fonction_qualite": "Chauffeur (MADIA SARL)",
+      "objet_mission": "Assurer la conduite du véhicule de service de l'équipe 1 tout au long de la mission sur les axes Centre, Est et Adamaoua.",
+      "libelle_signataire_gauche": "Le Chauffeur",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 10000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 10 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": false, "detail": "" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 10000, "nb_jours": 6, "type": "Forfait tout compris", "detail": "Forfait chauffeur" },
+        "credit_communication": { "actif": false, "montant": null, "nb_jours": null },
+        "connexion_internet": { "actif": false, "detail": "" },
+        "autre": { "actif": true, "lignes": [ { "libelle": "Imprévus route", "montant": 10000 } ] }
+      }
+    },
+    {
+      "id": "E2-01",
+      "equipe_id": "E2",
+      "civilite": "Monsieur",
+      "nom_complet": "NDONGO MBELE Alain",
+      "titre": "M.",
+      "fonction_qualite": "Chef de mission adjoint (Consultant MADIA SARL)",
+      "objet_mission": "Coordonner et conduire la mission de vérification des postes comptables sur les axes Littoral, Ouest et Nord-Ouest dans le cadre de la mise en œuvre du projet SIGIF 3.",
+      "libelle_signataire_gauche": "Le Consultant",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 20000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 20 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": false, "detail": "" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 40000, "nb_jours": 6, "type": "Perdiem mission", "detail": "" },
+        "credit_communication": { "actif": true, "mode": "par_jour", "montant": 15000, "nb_jours": 6 },
+        "connexion_internet": { "actif": true, "detail": "Abonnement internet mobile fourni par l'entreprise" },
+        "autre": { "actif": true, "lignes": [ { "libelle": "Carburant et péages", "montant": 50000 } ] }
+      }
+    },
+    {
+      "id": "E2-02",
+      "equipe_id": "E2",
+      "civilite": "Monsieur",
+      "nom_complet": "FOTSO TAGNE Paul Emile",
+      "titre": "M.",
+      "fonction_qualite": "Expert Finances Publiques (Représentant MOA)",
+      "objet_mission": "Vérifier les postes comptables des structures visitées sur les axes Littoral, Ouest et Nord-Ouest dans le cadre de la mise en œuvre du projet SIGIF 3.",
+      "libelle_signataire_gauche": "L'Expert MINFOF",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 20000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 20 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": false, "detail": "" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 40000, "nb_jours": 6, "type": "Perdiem mission", "detail": "" },
+        "credit_communication": { "actif": true, "mode": "par_jour", "montant": 10000, "nb_jours": 6 },
+        "connexion_internet": { "actif": true, "detail": "Abonnement internet mobile fourni par l'entreprise" },
+        "autre": { "actif": false, "lignes": [] }
+      }
+    },
+    {
+      "id": "E2-03",
+      "equipe_id": "E2",
+      "civilite": "Madame",
+      "nom_complet": "MBALLA ATANGA Delphine",
+      "titre": "Mme",
+      "fonction_qualite": "Analyste Financier (MADIA SARL)",
+      "objet_mission": "Contrôler les états de rapprochement bancaire et les journaux comptables des structures visitées sur les axes Littoral, Ouest et Nord-Ouest.",
+      "libelle_signataire_gauche": "Le Consultant",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 10000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 10 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": true, "montant": 5000, "detail": "Forfait transport urbain" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 15000, "nb_jours": 6, "type": "Perdiem mission", "detail": "Taux analyste — écart vis-à-vis du Chef de mission adjoint, à valider" },
+        "credit_communication": { "actif": true, "mode": "par_jour", "montant": 5000, "nb_jours": 6 },
+        "connexion_internet": { "actif": false, "detail": "" },
+        "autre": { "actif": false, "lignes": [] }
+      }
+    },
+    {
+      "id": "E2-04",
+      "equipe_id": "E2",
+      "civilite": "Monsieur",
+      "nom_complet": "BILOA MBARGA Serge",
+      "titre": "M.",
+      "fonction_qualite": "Chauffeur (MADIA SARL)",
+      "objet_mission": "Assurer la conduite du véhicule de service de l'équipe 2 tout au long de la mission sur les axes Littoral, Ouest et Nord-Ouest.",
+      "libelle_signataire_gauche": "Le Chauffeur",
+      "avantages": {
+        "logement": { "actif": true, "nuitees": 6, "plafond": 10000, "detail": "Hébergement à la charge de MADIA SARL jusqu'à 10 000 FCFA/nuit" },
+        "transport": { "actif": true, "montant": null, "detail": "Transport pris en charge par l'entreprise (véhicule de service)" },
+        "transport_urbain": { "actif": false, "detail": "" },
+        "indemnite_mission": { "actif": true, "taux_journalier": 10000, "nb_jours": 6, "type": "Forfait tout compris", "detail": "Forfait chauffeur" },
+        "credit_communication": { "actif": false, "montant": null, "nb_jours": null },
+        "connexion_internet": { "actif": false, "detail": "" },
+        "autre": { "actif": true, "lignes": [ { "libelle": "Imprévus route", "montant": 10000 } ] }
+      }
+    }
+  ]
+}
