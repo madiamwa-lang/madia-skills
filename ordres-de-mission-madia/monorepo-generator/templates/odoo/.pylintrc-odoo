@@ -1,0 +1,36 @@
+[MASTER]
+load-plugins=pylint_odoo
+score=no
+
+[ODOOLINT]
+readme_template_url="https://github.com/OCA/maintainer-tools/blob/master/template/module/README.rst"
+valid_odoo_versions=16.0
+manifest_version_format="16\\.0\\.\\d+\\.\\d+\\.\\d+"
+
+[MESSAGES CONTROL]
+disable=
+    all,
+enable=
+    missing-readme,
+    missing-view-arch,
+    no-wizard-in-models,
+    sql-injection,
+    unnecessary-utf8-coding-comment,
+    pointless-statement,
+    print-used,
+    manifest-required-author,
+    manifest-required-key,
+    manifest-version-format,
+    method-compute,
+    method-inverse,
+    method-search,
+    attribute-deprecated,
+    api-one-deprecated,
+    api-one-multi-together,
+    translation-required,
+    translation-contains-variable,
+    odoo-addons-relative-import
+
+[REPORTS]
+output-format=colorized
+reports=no

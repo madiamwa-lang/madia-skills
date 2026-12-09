@@ -1,0 +1,17 @@
+# Configuration pre-commit spécialisée Odoo OCA
+repos:
+  - repo: https://github.com/OCA/pylint-odoo
+    rev: v8.0.21
+    hooks:
+      - id: pylint_odoo
+        name: pylint-odoo (OCA standard)
+        args:
+          - --rcfile=.claude/skills/dev-env-quality/templates/odoo/.pylintrc-odoo
+        files: ^(crm|backend/crm)/.*\.(py|xml|csv)$
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.4.4
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
